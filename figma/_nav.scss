@@ -1,0 +1,39 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 165px;
+    .logo{
+        display: flex;
+        gap: 3px;
+        align-items: center;
+    }
+    .links{
+        display: flex;
+        gap: 60px;
+    }
+    .btn{
+        display: flex;
+        align-items: center;
+        gap: 59px;
+    }
+    a{
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #272727;
+text-decoration: none;
+    }
+    a:hover{
+        color: #39DB4A;
+    }
+    button{
+        padding: 15px 27px;
+        background: #39DB4A;
+border-radius: 40px;
+border: none;
+color: white;
+    }
+}

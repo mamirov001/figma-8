@@ -1,0 +1,22 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 36px 160px;
+    .links{
+display: flex;
+gap: 64px;
+    }
+  a{
+    font-weight: 700;
+font-style: Bold;
+font-size: 14px;
+line-height: 120%;
+letter-spacing: 0%;
+text-decoration: none;
+color: #19182580;
+  }  
+  a:hover{
+    color: #222831;
+  }
+}

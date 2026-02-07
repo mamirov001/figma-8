@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    p{
+font-weight: 500;
+font-style: Medium;
+font-size: 26px;
+line-height: 171%;
+letter-spacing: 0%;
+color: #4A4A4A
+    }
+}
+@import "nav";
+@import "header";
+@import "section";
+@import "footer";
+
+

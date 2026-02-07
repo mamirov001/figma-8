@@ -1,0 +1,35 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 100px;
+    h1{
+font-weight: 800;
+font-size: 62px;
+line-height: 146%;
+letter-spacing: 0%;
+    }
+    strong{
+        color: #39DB4A;
+    }
+    .btn{
+        display: flex;
+        gap: 35px;
+        align-items: center;
+    }
+    button{
+        padding: 24px 47px;
+        background: #39DB4A;
+        border: none;
+        border-radius: 40px;
+        color: white;
+
+        box-shadow: -2px 22px 38px 0px #8EFF9A80;}
+        h3{
+font-weight: 600;
+font-size: 26px;
+line-height: 100%;
+letter-spacing: 0%;
+color: #4D4D4D;
+        }
+    }

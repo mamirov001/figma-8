@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    .img{
+        position: absolute;
+        z-index: -1;
+    }
+    p{
+font-weight: 400;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 0%;
+color: #19182580;
+
+    }
+   
+}
+@import "nav";
+@import "header";
+@import "section";
+@import "footer";
+

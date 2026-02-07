@@ -1,0 +1,27 @@
+footer{
+    display: flex;
+    padding: 128px 165px;
+    gap: 283px;
+
+    h3{
+font-weight: 700;
+font-style: Bold;
+font-size: 23px;
+line-height: 120%;
+letter-spacing: 0%;
+
+    }
+    a{
+font-weight: 400;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 0%;
+text-decoration: none;
+color: #191825BF;
+    }
+    .footer{
+        display: flex;
+    gap: 123px;
+
+    }
+}
